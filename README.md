@@ -1,13 +1,20 @@
 {
   "compilerOptions": {
+
+
     "target": "es5",
-    "module": "esnext",
-    "baseUrl": "./",
-    "moduleResolution": "node",
-    "paths": {
-      "@/*": [
-        "src/*"
-      ]
+
+          "module": "esnext",
+              
+                "baseUrl": "./",
+                        
+                "moduleResolution": "node",
+                         "paths": {
+                                 "@/*": [
+
+
+               "src/*"
+  v.        vc vc v    ]
     },
     "lib": [
       "esnext",
